@@ -18,7 +18,8 @@ import { blogArticles } from '@/data/blog';
 import { ProductCard } from '@/components/ProductCard';
 import { HeroSlider, type HeroSlide } from '@/components/HeroSlider';
 import { JsonLd } from '@/components/JsonLd';
-import { buildStaticMetadata, buildFaqSchema } from '@/lib/seo';
+import { buildStaticMetadata, buildFaqSchema, SITE_URL } from '@/lib/seo';
+import { ShareButtons } from '@/components/ShareButtons';
 
 export async function generateMetadata({
   params,
@@ -368,7 +369,7 @@ export default async function HomePage({
                       href={{ pathname: '/blog/[slug]', params: { slug: article.slugs[locale] } }}
                       className="inline-flex items-center gap-1.5 text-sm font-semibold text-nila-900 hover:text-nila-700"
                     >
-                      <span>{t('blogSection.readMore')}</span>
+                      <span>{t('blogSection.readMore')}<span className="sr-only">: {a.title}</span></span>
                       <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
                     </Link>
                   </div>
@@ -405,6 +406,10 @@ export default async function HomePage({
             ))}
           </div>
         </div>
+      </section>
+
+      <section className="border-b border-sand-border bg-white py-8">
+        <ShareButtons url={`${SITE_URL}/${locale}`} title={t('hero.h1')} label="Share:" />
       </section>
 
       {/* Final B2B CTA */}

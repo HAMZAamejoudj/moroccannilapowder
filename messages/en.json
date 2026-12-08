@@ -39,7 +39,7 @@
         {
           "eyebrow": "Packaged wholesale & private label from 50 pieces",
           "title": "Moroccan Blue Nila Powder, wholesale & private label",
-          "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+          "description": "Moroccan blue Nila in powder and stone formats for brands, spas and distributors, with a finer powder available on request.",
           "image": "/images/catalog/raw-blue-nila-powder.webp",
           "imageAlt": "Raw blue Nila powder and chunks inside a blue plastic bag"
         },
@@ -64,30 +64,30 @@
     },
     "trust": {
       "heading": "Packaged wholesale & private label from 50 pieces",
-      "subtitle": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product.",
+      "subtitle": "Documentation, packaging and ordering terms are confirmed with our export desk for every product and batch.",
       "items": [
         {
           "title": "Packaged orders from 50 pieces",
-          "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+          "description": "Our minimum for packaged wholesale and private-label orders is 50 pieces; larger volumes are quoted individually."
         },
         {
           "title": "Three complementary Nila products",
-          "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation."
+          "description": "Choose between blue Nila powder, solid Nila stone and a fine powder format available on request."
         },
         {
           "title": "Quality documents on request",
-          "description": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product."
+          "description": "Ask for the COA, SDS and certification documents that apply to your product; scope is confirmed per batch."
         },
         {
           "title": "Packaging and labeling by quotation",
-          "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+          "description": "Jar sizes, label artwork and finishing options are agreed with you when we prepare your quotation."
         }
       ]
     },
     "productsSection": {
       "eyebrow": "Wholesale & Bulk Range",
       "heading": "One ingredient. Three ways to build your collection.",
-      "subtitle": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+      "subtitle": "Compare powder, stone and fine-format options side by side before you request a sample or quote.",
       "viewAll": "View Full Nila Catalog",
       "viewSpecs": "View Specifications"
     },
@@ -126,10 +126,10 @@
     "privateLabelTeaser": {
       "eyebrow": "Turnkey OEM / ODM Manufacturing",
       "heading": "Build your Nila beauty collection",
-      "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation.",
+      "description": "Launch your own Nila line with our OEM / ODM team: formats, labels and volumes are quoted to fit your brand.",
       "points": [
-        "Packaged wholesale & private label from 50 pieces",
-        "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product."
+        "Wholesale and private label starting from 50 pieces",
+        "Documentation such as COA and SDS shared on request, per product"
       ],
       "cta": "Explore Private Label Program",
       "imageAlt": "Packaging concept — illustrative image"
@@ -147,11 +147,11 @@
       "items": [
         {
           "question": "What is the minimum order quantity (MOQ) for bulk Moroccan Nila powder?",
-          "answer": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+          "answer": "Packaged orders start at 50 pieces. Larger bulk quantities are priced on quotation."
         },
         {
           "question": "Do you provide COA, MSDS, and Certificate of Origin for customs clearance?",
-          "answer": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product."
+          "answer": "Yes, we can share the COA, SDS and applicable certificates for each product on request. Ask our export desk which documents your destination requires."
         },
         {
           "question": "Can I order Nila in stone form?",
@@ -159,13 +159,13 @@
         },
         {
           "question": "How fast do you ship bulk Nila powder to Europe, North America, and the Gulf?",
-          "answer": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+          "answer": "Lead times depend on volume, packaging and destination. Our export desk confirms the shipping schedule and carrier options in your quotation."
         }
       ]
     },
     "finalCta": {
       "heading": "Request Wholesale Quote",
-      "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+      "description": "Tell us your product, volume and destination, and our export desk will reply with a tailored wholesale or private-label quote.",
       "primaryCta": "Request Wholesale Quote",
       "secondaryCta": "View Private Label Options"
     }
@@ -188,7 +188,7 @@
     "requestQuote": "Request Pricing",
     "bulkBanner": {
       "heading": "Need Custom Mesh Sizing or Bespoke Nila Formulations?",
-      "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation.",
+      "description": "Share your required mesh size or formulation brief and our team will confirm what can be supplied.",
       "cta": "Speak With Our Formulation Desk"
     },
     "illustrative": "Raw Nila reference photo — fine format to be confirmed",
