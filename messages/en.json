@@ -1,0 +1,561 @@
+{
+  "site": {
+    "brandName": "Moroccan Nila Powder",
+    "brandShort": "Moroccan Nila",
+    "tagline": "Dedicated Moroccan Blue Nila Wholesale & Private Label Manufacturer",
+    "location": "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Morocco",
+    "email": "contact@moroccannilapowder.com",
+    "phone": "+212 633-760405",
+    "responseTime": "Confirm product specifications, documentation and shipping arrangements with our team.",
+    "whatsappLabel": "WhatsApp B2B: +212 633-760405",
+    "whatsappFloat": "WhatsApp B2B"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "benefits": "Benefits",
+    "privateLabel": "Private Label",
+    "blog": "Blog",
+    "contact": "Contact",
+    "requestQuote": "Request Wholesale Quote",
+    "languageLabel": "Select language",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "home": {
+    "seo": {
+      "title": "Moroccan Blue Nila Powder, wholesale & private label | Moroccan Nila Powder",
+      "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation."
+    },
+    "hero": {
+      "eyebrow": "Export • Bulk • Private Label",
+      "h1": "Moroccan Blue Nila Powder, wholesale & private label",
+      "subtitle": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+      "primaryCta": "Request a quote",
+      "secondaryCta": "Explore Nila Catalog",
+      "imageAlt": "Raw blue Nila powder and chunks inside a blue plastic bag",
+      "whatsappCta": "Chat on WhatsApp",
+      "slides": [
+        {
+          "eyebrow": "Packaged wholesale & private label from 50 pieces",
+          "title": "Moroccan Blue Nila Powder, wholesale & private label",
+          "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+          "image": "/images/catalog/raw-blue-nila-powder.webp",
+          "imageAlt": "Raw blue Nila powder and chunks inside a blue plastic bag"
+        },
+        {
+          "eyebrow": "Raw solid format",
+          "title": "Moroccan Blue Nila Stone",
+          "description": "Blue Nila in its solid, irregular stone form, for professional sourcing and sample evaluation.",
+          "image": "/images/original-nila/blue-nila-stone-cloth.webp",
+          "imageAlt": "Authentic supplied photograph of blue Nila stone pieces on a white surface"
+        }
+      ],
+      "pause": "Pause slideshow",
+      "play": "Play slideshow",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "slide": "Slide"
+    },
+    "geoAnswer": {
+      "eyebrow": "Our signature ingredient",
+      "heading": "What is Authentic Moroccan Blue Nila Powder?",
+      "body": "Nila is a name used for blue materials marketed in Moroccan beauty traditions. Its exact composition can vary, so verify the ingredient identity and cosmetic suitability before sourcing."
+    },
+    "trust": {
+      "heading": "Packaged wholesale & private label from 50 pieces",
+      "subtitle": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product.",
+      "items": [
+        {
+          "title": "Packaged orders from 50 pieces",
+          "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+        },
+        {
+          "title": "Three complementary Nila products",
+          "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation."
+        },
+        {
+          "title": "Quality documents on request",
+          "description": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product."
+        },
+        {
+          "title": "Packaging and labeling by quotation",
+          "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+        }
+      ]
+    },
+    "productsSection": {
+      "eyebrow": "Wholesale & Bulk Range",
+      "heading": "One ingredient. Three ways to build your collection.",
+      "subtitle": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+      "viewAll": "View Full Nila Catalog",
+      "viewSpecs": "View Specifications"
+    },
+    "comparison": {
+      "eyebrow": "Buyer Due Diligence",
+      "heading": "How to evaluate blue Nila powder",
+      "subtitle": "Evaluate a sample and its supporting documents; appearance alone cannot establish ingredient identity.",
+      "columns": {
+        "criterion": "What to check",
+        "authentic": "Useful evidence",
+        "counterfeit": "What it cannot prove"
+      },
+      "rows": [
+        {
+          "criterion": "Color and appearance",
+          "authentic": "Record the sample color and compare batches under consistent lighting.",
+          "counterfeit": "Blue color alone does not identify an ingredient or prove purity."
+        },
+        {
+          "criterion": "Rinse and dispersion",
+          "authentic": "Observe a sample under a documented test protocol.",
+          "counterfeit": "Water dispersion or staining is not proof of safety or authenticity."
+        },
+        {
+          "criterion": "Particle size",
+          "authentic": "Request a batch-specific sieve or particle-size report.",
+          "counterfeit": "Visual inspection cannot establish a specific particle-size grade."
+        },
+        {
+          "criterion": "Composition and safety",
+          "authentic": "Request ingredient identity and relevant batch test reports.",
+          "counterfeit": "A generic certificate does not replace batch-specific assessment."
+        }
+      ]
+    },
+    "privateLabelTeaser": {
+      "eyebrow": "Turnkey OEM / ODM Manufacturing",
+      "heading": "Build your Nila beauty collection",
+      "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation.",
+      "points": [
+        "Packaged wholesale & private label from 50 pieces",
+        "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product."
+      ],
+      "cta": "Explore Private Label Program",
+      "imageAlt": "Packaging concept — illustrative image"
+    },
+    "blogSection": {
+      "eyebrow": "Technical & Market Insights",
+      "heading": "Moroccan Nila Sourcing & Formulation Guides",
+      "subtitle": "Practical research for cosmetic chemists, spa directors, and international wholesale importers.",
+      "viewAll": "Read All Articles",
+      "readMore": "Read Article"
+    },
+    "faq": {
+      "eyebrow": "Wholesale & Export FAQ",
+      "heading": "Frequently Asked Questions from International Buyers",
+      "items": [
+        {
+          "question": "What is the minimum order quantity (MOQ) for bulk Moroccan Nila powder?",
+          "answer": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+        },
+        {
+          "question": "Do you provide COA, MSDS, and Certificate of Origin for customs clearance?",
+          "answer": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product."
+        },
+        {
+          "question": "Can I order Nila in stone form?",
+          "answer": "Packaged orders start at 50 pieces; individual piece sizes, bulk weight and documentation are confirmed by quotation."
+        },
+        {
+          "question": "How fast do you ship bulk Nila powder to Europe, North America, and the Gulf?",
+          "answer": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Request Wholesale Quote",
+      "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+      "primaryCta": "Request Wholesale Quote",
+      "secondaryCta": "View Private Label Options"
+    }
+  },
+  "productsPage": {
+    "seo": {
+      "title": "Moroccan Blue Nila Powder, wholesale & private label | Products",
+      "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation."
+    },
+    "eyebrow": "B2B Product Catalog",
+    "h1": "One ingredient. Three ways to build your collection.",
+    "subtitle": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+    "filterAll": "All Formats",
+    "filterRaw": "Powder & stone",
+    "filterFormulated": "Fine formats",
+    "moqLabel": "MOQ",
+    "plMoqLabel": "Private Label",
+    "originLabel": "Origin",
+    "viewDetails": "Full Technical Specs",
+    "requestQuote": "Request Pricing",
+    "bulkBanner": {
+      "heading": "Need Custom Mesh Sizing or Bespoke Nila Formulations?",
+      "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation.",
+      "cta": "Speak With Our Formulation Desk"
+    },
+    "illustrative": "Raw Nila reference photo — fine format to be confirmed",
+    "actualPhoto": "Original product photo",
+    "searchPlaceholder": "Search products",
+    "noResults": "No matching products",
+    "verificationNotice": "Ask for the verified ingredient list and directions before selecting a cosmetic application."
+  },
+  "productDetail": {
+    "breadcrumbHome": "Home",
+    "breadcrumbProducts": "Products",
+    "requestQuote": "Request Bulk / Private Label Quote",
+    "requestSample": "Order Lab Sample + COA",
+    "overviewHeading": "Product Overview & Commercial Positioning",
+    "specsHeading": "Technical Specifications & Export Parameters",
+    "benefitsHeading": "Key Cosmetic Benefits",
+    "applicationsHeading": "Recommended Cosmetic Applications",
+    "formulationHeading": "Formulator Guidance & Usage Notes",
+    "faqHeading": "Product-Specific B2B Questions",
+    "relatedHeading": "Related Moroccan Nila Formats",
+    "specLabels": {
+      "sku": "SKU Reference",
+      "origin": "Geographic Origin",
+      "inci": "INCI Declaration",
+      "mesh": "Particle Size / Texture",
+      "moqBulk": "Bulk Wholesale MOQ",
+      "moqPrivateLabel": "Private Label MOQ",
+      "packaging": "Bulk & Retail Packaging",
+      "shelfLife": "Shelf Life",
+      "leadTime": "Production Lead Time",
+      "docs": "Quality documents on request"
+    },
+    "illustrative": "Raw Nila reference photo — fine format to be confirmed",
+    "actualPhoto": "Original product photo",
+    "onRequest": "Confirm with our team",
+    "verificationNotice": "Technical specifications and availability must be confirmed before ordering.",
+    "certificationHeading": "Quality & certification documentation",
+    "certificationDescription": "Our company reports organic certification documentation from USDA Organic, ECOCERT and CCPB. Request current certificates to confirm whether this specific product is covered, including any 100% organic claim. For the US market, request the applicable FDA regulatory documentation; this does not imply FDA approval of the cosmetic product."
+  },
+  "benefitsPage": {
+    "seo": {
+      "title": "Blue Nila: traditional uses and cosmetic applications | Moroccan Nila Powder",
+      "description": "Discover the differences between Nila powder and stone, traditional uses and the documentation needed for professional cosmetic applications."
+    },
+    "eyebrow": "Ingredient Science & Heritage",
+    "h1": "Blue Nila: traditional uses and cosmetic applications",
+    "subtitle": "Discover the differences between Nila powder and stone, traditional uses and the documentation needed for professional cosmetic applications.",
+    "imageAlt": "Product photo: raw material",
+    "geoSummary": {
+      "heading": "Core Cosmetic Properties at a Glance",
+      "body": "Discover the differences between Nila powder and stone, traditional uses and the documentation needed for professional cosmetic applications."
+    },
+    "pillars": [
+      {
+        "title": "Moroccan Blue Nila Powder",
+        "description": "Traditional Moroccan beauty ingredient; evaluate the actual material for the intended cosmetic use."
+      },
+      {
+        "title": "Moroccan Blue Nila Stone",
+        "description": "Blue Nila in its solid, irregular stone form, for professional sourcing and sample evaluation."
+      },
+      {
+        "title": "Fine Blue Nila Powder",
+        "description": "Ask about a finer blue Nila powder format for professional cosmetic projects."
+      }
+    ],
+    "applications": {
+      "heading": "One ingredient. Three ways to build your collection.",
+      "subtitle": "Ask for the verified ingredient list and directions before selecting a cosmetic application.",
+      "columns": {
+        "format": "Product Format",
+        "dosage": "Specifications",
+        "pairing": "Applications",
+        "target": "Collection"
+      },
+      "rows": [
+        {
+          "format": "Blue Nila Powder",
+          "dosage": "Confirm with our team",
+          "pairing": "For ingredient sourcing, sample evaluation and professionally assessed cosmetic formulations.",
+          "target": "The signature ingredient"
+        },
+        {
+          "format": "Nila Stone",
+          "dosage": "Confirm with our team",
+          "pairing": "Raw-material sourcing, sample review and professional processing assessment.",
+          "target": "Raw solid format"
+        },
+        {
+          "format": "Fine Nila Powder",
+          "dosage": "Confirm with our team",
+          "pairing": "Discuss particle-size requirements for professional formulation and packaging projects.",
+          "target": "Fine format · on request"
+        }
+      ]
+    },
+    "disclaimer": "Confirm ingredient identity, intended use and batch documentation before cosmetic application. Do not infer safety or efficacy from color or texture alone.",
+    "cta": {
+      "heading": "Request Technical Formulation Sheets & Samples",
+      "description": "Confirm product specifications, documentation and shipping arrangements with our team.",
+      "button": "Request Lab Samples"
+    }
+  },
+  "privateLabelPage": {
+    "seo": {
+      "title": "Moroccan Nila Powder Private Label & OEM Manufacturing | MoroccanNilaPowder.com",
+      "description": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation."
+    },
+    "eyebrow": "Turnkey OEM / ODM Program",
+    "h1": "Build your Nila beauty collection",
+    "subtitle": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation.",
+    "imageAlt": "Packaging concept — illustrative image",
+    "highlights": [
+      {
+        "value": "From 50 pieces",
+        "label": "Minimum per SKU"
+      },
+      {
+        "value": "Confirm with our team",
+        "label": "Standard Lead Time"
+      },
+      {
+        "value": "Confirm with our team",
+        "label": "Label options"
+      },
+      {
+        "value": "On request",
+        "label": "Quality documents on request"
+      }
+    ],
+    "stepsHeading": "Five-Step Private Label Launch Workflow",
+    "steps": [
+      {
+        "step": "01",
+        "title": "SKU Selection & Lab Sampling",
+        "description": "Choose a product and request a representative sample."
+      },
+      {
+        "step": "02",
+        "title": "Packaging & Vessel Specification",
+        "description": "Discuss available packaging and labeling options."
+      },
+      {
+        "step": "03",
+        "title": "Label Compliance & Artwork Proofing",
+        "description": "Review documentation and labeling requirements for your destination."
+      },
+      {
+        "step": "04",
+        "title": "Small-Batch or Industrial Production",
+        "description": "Confirm the order, approval process and timeline."
+      },
+      {
+        "step": "05",
+        "title": "Export Documentation & Global Dispatch",
+        "description": "Confirm available delivery options and required documents."
+      }
+    ],
+    "packagingHeading": "Packaging Formats & MOQ Tiers",
+    "packagingTiers": [
+      {
+        "name": "Retail Powder Jars",
+        "sizes": "Confirm with our team",
+        "materials": "Confirm with our team",
+        "moq": "From 50 pieces",
+        "bestFor": "E-commerce DTC brands, boutiques & gift sets"
+      },
+      {
+        "name": "High-Barrier Stand-Up Pouches",
+        "sizes": "Confirm with our team",
+        "materials": "Confirm with our team",
+        "moq": "From 50 pieces",
+        "bestFor": "Clean-beauty refill lines & international marketplaces"
+      },
+      {
+        "name": "Spa & Backbar Buckets / Jars",
+        "sizes": "Confirm with our team",
+        "materials": "Confirm with our team",
+        "moq": "From 50 pieces",
+        "bestFor": "Hammam spas, hotels & professional estheticians"
+      },
+      {
+        "name": "Industrial Bulk Drums & Sacks",
+        "sizes": "Confirm with our team",
+        "materials": "Confirm with our team",
+        "moq": "Bulk on quotation",
+        "bestFor": "Cosmetic manufacturers, contract fillers & regional distributors"
+      }
+    ],
+    "cta": {
+      "heading": "Start Your Private Label Nila Project Today",
+      "description": "Share your target SKU count, preferred jar or pouch format, and destination market to receive a detailed per-unit quotation.",
+      "button": "Request Private Label Quote"
+    }
+  },
+  "blogPage": {
+    "seo": {
+      "title": "Moroccan Nila Journal — Sourcing, Authenticity & Formulation Guides | MoroccanNilaPowder.com",
+      "description": "In-depth B2B guides on Moroccan Blue Nila powder: authenticating pure Saharan Nila vs. fakes, INCI compliance, cosmetic formulation usage rates, and private label export logistics."
+    },
+    "eyebrow": "Authority Knowledge Hub",
+    "h1": "Moroccan Nila Sourcing, Testing & Formulation Journal",
+    "subtitle": "Original technical research written for cosmetic formulators, wholesale importers, spa directors, and private-label brand founders.",
+    "readMore": "Read Full Guide",
+    "minRead": "min read",
+    "publishedLabel": "Published",
+    "authorLabel": "Editorial Team",
+    "backToBlog": "Back to All Guides",
+    "keyTakeawayTitle": "Executive Summary (GEO Reference)",
+    "relatedTitle": "Continue Reading",
+    "articleCta": {
+      "heading": "Need Verified Lab Data or Samples for Your Project?",
+      "description": "Request our current batch COA, MSDS, and tiered wholesale pricing for authentic Moroccan Blue Nila.",
+      "button": "Contact Export Desk"
+    },
+    "allCategories": "All Articles",
+    "featuredLabel": "Featured Guide",
+    "searchPlaceholder": "Search articles...",
+    "clearSearch": "Clear search",
+    "noResults": "No articles matched your search or selected category.",
+    "updatedLabel": "Updated",
+    "tocTitle": "Table of Contents",
+    "referencesTitle": "References & Regulatory Sources",
+    "faqTitle": "Frequently Asked Questions",
+    "recommendedProductsTitle": "Recommended Moroccan Nila Formats",
+    "illustrative": "Illustrative photography"
+  },
+  "contactPage": {
+    "seo": {
+      "title": "Contact & Wholesale Quote Request — Moroccan Blue Nila Supplier | MoroccanNilaPowder.com",
+      "description": "Request wholesale bulk pricing, laboratory samples, batch COA/MSDS documentation, or private label quotations directly from our Moroccan Blue Nila export team."
+    },
+    "eyebrow": "Direct B2B Export Desk",
+    "h1": "Request a Wholesale or Private Label Quote",
+    "subtitle": "Packaged orders start at 50 pieces. Bulk quantities, available formats and labeling are confirmed by quotation.",
+    "directInfo": {
+      "heading": "Morocco Export Office",
+      "addressLabel": "Sourcing & Export Hub",
+      "addressValue": "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Morocco",
+      "emailLabel": "Export & B2B Inquiries",
+      "phoneLabel": "Direct Trade Line",
+      "hoursLabel": "Business Hours",
+      "hoursValue": "Monday – Friday, 08:30 – 18:00 (GMT+1)",
+      "docsNote": "Confirm product specifications, documentation and shipping arrangements with our team."
+    },
+    "form": {
+      "heading": "B2B Inquiry & Quotation Form",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Claire Moreau",
+      "companyLabel": "Company / Brand Name",
+      "companyPlaceholder": "e.g. Lumière Botanicals SAS",
+      "emailLabel": "Business Email",
+      "emailPlaceholder": "name@company.com",
+      "countryLabel": "Destination Country / Market",
+      "countryPlaceholder": "e.g. United States, France, UAE, Spain",
+      "inquiryTypeLabel": "Inquiry Type",
+      "inquiryTypes": {
+        "bulk": "Bulk powder (quotation)",
+        "privateLabel": "Private label (50+ pieces)",
+        "samples": "Samples and documentation inquiry",
+        "distribution": "Regional Distribution Partnership"
+      },
+      "productLabel": "Primary Product of Interest",
+      "volumeLabel": "Estimated Order Quantity",
+      "volumePlaceholder": "e.g. 25 kg bulk or 300 branded 100 g jars",
+      "messageLabel": "Project Details, Packaging & Compliance Needs",
+      "messagePlaceholder": "Specify desired mesh size, packaging type, target market regulations (EU CPNP, FDA, SFDA), and target timeline.",
+      "submit": "Submit Wholesale Inquiry",
+      "submitting": "Submitting inquiry...",
+      "successTitle": "Wholesale Inquiry Received",
+      "successBody": "Thank you. Your inquiry reference has been logged for our export desk. Expect our formal quote and documentation checklist within 24 business hours.",
+      "reset": "Send Another Inquiry",
+      "errors": {
+        "name": "Please enter your full name (at least 2 characters).",
+        "company": "Please enter your company, spa, or brand name.",
+        "email": "Please enter a valid business email address.",
+        "country": "Please specify your destination country or market.",
+        "message": "Please share brief details about your project (at least 15 characters).",
+        "server": "We could not process your request right now. Please try again or email contact@moroccannilapowder.com."
+      }
+    }
+  },
+  "legal": {
+    "privacy": {
+      "seo": {
+        "title": "Privacy Policy | MoroccanNilaPowder.com",
+        "description": "How MoroccanNilaPowder.com collects, protects, and processes B2B inquiry data, export correspondence, and technical analytics in compliance with GDPR and Moroccan Law 09-08."
+      },
+      "eyebrow": "Legal & Data Protection",
+      "h1": "Privacy Policy",
+      "updated": "Last updated: December 2026",
+      "sections": [
+        {
+          "title": "1. Data Controller & Scope",
+          "body": "MoroccanNilaPowder.com operates as a B2B Moroccan Blue Nila manufacturer and international exporter based in Morocco. This Privacy Policy explains how we collect and safeguard personal and business data submitted through our multilingual website (English, French, Arabic, and Spanish) in alignment with the EU General Data Protection Regulation (GDPR) and Moroccan Law 09-08."
+        },
+        {
+          "title": "2. Information We Collect",
+          "body": "When you submit a wholesale quote request, laboratory sample inquiry, or private-label brief, we collect only the business details you voluntarily provide: full name, company name, business email address, destination country, product specifications, and project notes. We do not sell, rent, or trade contact lists to third-party brokers."
+        },
+        {
+          "title": "3. Purpose & Lawful Basis of Processing",
+          "body": "We process your inquiry data strictly to prepare commercial quotations, issue requested compliance documents (COA, MSDS, TDS), coordinate sample or freight logistics, and fulfill contractual export obligations."
+        },
+        {
+          "title": "4. Data Retention & International Transfers",
+          "body": "B2B correspondence and commercial export records are retained only for as long as necessary to support active commercial relationships or satisfy statutory customs and accounting requirements. Technical safeguards, encrypted transport (HTTPS/TLS), and role-restricted access protect all stored records."
+        },
+        {
+          "title": "5. Your Privacy Rights",
+          "body": "You may request access, correction, portability, or deletion of your stored contact details at any time by writing to contact@moroccannilapowder.com."
+        }
+      ]
+    },
+    "terms": {
+      "seo": {
+        "title": "Terms and Conditions | MoroccanNilaPowder.com",
+        "description": "Commercial B2B terms governing wholesale orders, private label production, quality documentation, Incoterms shipping, and cosmetic compliance on MoroccanNilaPowder.com."
+      },
+      "eyebrow": "Commercial & Legal Terms",
+      "h1": "Terms and Conditions",
+      "updated": "Last updated: December 2026",
+      "sections": [
+        {
+          "title": "1. B2B Commercial Scope",
+          "body": "MoroccanNilaPowder.com provides wholesale bulk raw materials and private-label cosmetic manufacturing services primarily for business entities, cosmetic brands, laboratories, spas, and distributors. All quotations issued by our export desk remain valid for 15 calendar days unless stated otherwise on the proforma invoice."
+        },
+        {
+          "title": "2. Quality Specifications & Natural Variance",
+          "body": "Authentic Moroccan Blue Nila is a natural mineral-botanical cosmetic material. Minor lot-to-lot hue nuances may occur naturally while remaining strictly within the colorimetric, microbiological, and heavy-metal tolerances stated on the accompanying batch Certificate of Analysis (COA)."
+        },
+        {
+          "title": "3. Minimum Order Quantities & Private Label Artwork",
+          "body": "Bulk raw material orders start at 5 kg per grade; private-label runs start at 50 units per SKU. For private-label projects, the buyer warrants full intellectual property ownership of submitted trademarks and assumes final sign-off responsibility on approved label proofs prior to printing."
+        },
+        {
+          "title": "4. Shipping, Incoterms & Customs Compliance",
+          "body": "International shipments are dispatched under agreed Incoterms (EXW Agadir, FOB Casablanca, CIF, or DAP via express air courier). While we provide standard export documents (Commercial Invoice, Packing List, Certificate of Origin, COA, and MSDS), the importer of record is responsible for destination market cosmetic registration (such as EU CPNP, UK SCPN, FDA MoCRA, or GCC SFDA) and local customs duties."
+        },
+        {
+          "title": "5. Cosmetic Use Disclaimer & Governing Law",
+          "body": "All products supplied are intended strictly for external cosmetic manufacturing and topical skincare applications—not for ingestion or medical claims. Commercial disputes not resolved amicably fall under the jurisdiction of the Commercial Court of Agadir, Kingdom of Morocco."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "description": "Explore Moroccan blue Nila powder and Nila stone, with a fine powder format on request. Packaged orders from 50 pieces; bulk on quotation.",
+    "catalogHeading": "Nila Catalog",
+    "companyHeading": "Company & Resources",
+    "legalHeading": "Compliance & Legal",
+    "languagesHeading": "Languages",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "copyright": "MoroccanNilaPowder.com. All rights reserved.",
+    "complianceBadge": "Request the product-specific COA, SDS and any applicable certification documents. Availability and scope must be confirmed for each product.",
+    "paymentMethodsHeading": "Payment Methods",
+    "shippingPartnersHeading": "Our Shipping Partners"
+  },
+  "errors": {
+    "notFoundCode": "404",
+    "notFoundTitle": "Page Not Found",
+    "notFoundBody": "The Moroccan Nila resource or product page you requested could not be found. Explore our wholesale catalog or return to the homepage.",
+    "backHome": "Return to Homepage",
+    "browseProducts": "Browse Nila Catalog",
+    "errorTitle": "Something Went Wrong",
+    "errorBody": "An unexpected error occurred while loading this page. Please retry or contact our export team directly.",
+    "retry": "Try Again"
+  }
+}

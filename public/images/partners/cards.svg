@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 48" width="175" height="48">
+    <rect width="175" height="48" rx="6" fill="#FFFFFF"/>
+    <rect x="10" y="12" width="44" height="24" rx="4" fill="#1A1F71"/>
+    <text x="32" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="900" font-style="italic" fill="#FFFFFF">VISA</text>
+    <rect x="62" y="12" width="48" height="24" rx="4" fill="#F3F4F6"/>
+    <circle cx="81" cy="24" r="7.5" fill="#EB001B"/>
+    <circle cx="91" cy="24" r="7.5" fill="#F79E1B" fill-opacity="0.88"/>
+    <rect x="118" y="12" width="47" height="24" rx="4" fill="#006FCF"/>
+    <text x="141.5" y="27.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.5" font-weight="800" fill="#FFFFFF">AMEX</text>
+  </svg>

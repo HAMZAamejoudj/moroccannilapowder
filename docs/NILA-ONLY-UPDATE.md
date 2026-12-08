@@ -1,0 +1,7 @@
+# Nila-only update — 2026-12-08
+
+Based on the latest uploaded project. Active catalog: Moroccan Blue Nila Powder, Moroccan Blue Nila Stone, Fine Blue Nila Powder (on request; availability and particle size unverified). The supplied stone photograph is used without generating a replacement; the fine format image is a crop of the original raw Nila photo, explicitly marked as a reference.
+
+Removed Beldi soap, Nila & Argan scrub and other mixed offerings from active product data, localized copy, hero, benefits, footer/contact selections (data-driven), blog recommendations and obsolete public product imagery. Old product slugs redirect to the catalog. Two repurposed blog topics have new slugs with redirects from the old slugs. Eight articles in EN/FR/AR/ES were rewritten as focused, concise Nila guides; their depth and references can be expanded in a subsequent editorial review. Existing certification text remains conditional on product-specific documentation; packaged MOQ remains 50 pieces, bulk by quotation.
+
+Checks: TypeScript passed. Content check passed (12 localized product entries, 32 localized articles, translation key parity, 35 source image references and related IDs). Production build attempted but failed to download the Linux SWC binary because npm DNS/network was unavailable. Browser rendering and live SEO not verified. No production deployment. Secret environment files, Git directory, node_modules and build caches are excluded from this ZIP. Keep original local environment settings and repository when integrating.

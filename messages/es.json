@@ -1,0 +1,561 @@
+{
+  "site": {
+    "brandName": "Moroccan Nila Powder",
+    "brandShort": "Moroccan Nila",
+    "tagline": "Proveedor Especializado de Polvo de Nila Azul Marroquí al por Mayor y Marca Blanca",
+    "location": "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Marruecos",
+    "email": "contact@moroccannilapowder.com",
+    "phone": "+212 633-760405",
+    "responseTime": "Confirma las especificaciones, los documentos y las condiciones de envío con nuestro equipo.",
+    "whatsappLabel": "WhatsApp B2B: +212 633-760405",
+    "whatsappFloat": "WhatsApp B2B"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "benefits": "Beneficios",
+    "privateLabel": "Marca Blanca",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "requestQuote": "Solicitar presupuesto",
+    "languageLabel": "Seleccionar idioma",
+    "openMenu": "Abrir menú de navegación",
+    "closeMenu": "Cerrar menú de navegación"
+  },
+  "home": {
+    "seo": {
+      "title": "Polvo de nila azul marroquí al por mayor y marca blanca | Moroccan Nila Powder",
+      "description": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización."
+    },
+    "hero": {
+      "eyebrow": "Exportación • Granel • Marca Blanca",
+      "h1": "Polvo de nila azul marroquí al por mayor y marca blanca",
+      "subtitle": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización.",
+      "primaryCta": "Solicitar cotización",
+      "secondaryCta": "Ver catálogo de nila",
+      "imageAlt": "Polvo azul de nila y trozos en una bolsa azul",
+      "whatsappCta": "Chatear por WhatsApp",
+      "slides": [
+        {
+          "eyebrow": "Mayorista envasado y marca blanca desde 50 unidades",
+          "title": "Polvo de nila azul marroquí al por mayor y marca blanca",
+          "description": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización.",
+          "image": "/images/catalog/raw-blue-nila-powder.webp",
+          "imageAlt": "Polvo azul de nila y trozos en una bolsa azul"
+        },
+        {
+          "eyebrow": "Formato sólido en bruto",
+          "title": "Piedra de nila azul marroquí",
+          "description": "Nila azul en piezas sólidas irregulares para abastecimiento profesional y evaluación de muestras.",
+          "image": "/images/original-nila/blue-nila-stone-cloth.webp",
+          "imageAlt": "Fotografía proporcionada de piedras de nila azul sobre fondo blanco"
+        }
+      ],
+      "pause": "Pausar presentación",
+      "play": "Reproducir presentación",
+      "previous": "Diapositiva anterior",
+      "next": "Diapositiva siguiente",
+      "slide": "Diapositiva"
+    },
+    "geoAnswer": {
+      "eyebrow": "Nuestro ingrediente principal",
+      "heading": "¿Qué es el auténtico polvo de nila azul marroquí?",
+      "body": "Nila es un nombre utilizado para materiales azules comercializados en las tradiciones de belleza marroquíes. Su composición puede variar; verifica la identidad del ingrediente y su idoneidad cosmética antes de comprar."
+    },
+    "trust": {
+      "heading": "Mayorista envasado y marca blanca desde 50 unidades",
+      "subtitle": "Solicita el COA, la FDS y los documentos de certificación aplicables. Confirma su disponibilidad y alcance para cada referencia.",
+      "items": [
+        {
+          "title": "Pedidos envasados desde 50 unidades",
+          "description": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización."
+        },
+        {
+          "title": "Tres referencias complementarias",
+          "description": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización."
+        },
+        {
+          "title": "Documentación de calidad bajo consulta",
+          "description": "Solicita el COA, la FDS y los documentos de certificación aplicables. Confirma su disponibilidad y alcance para cada referencia."
+        },
+        {
+          "title": "Envase y etiquetado bajo cotización",
+          "description": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización."
+        }
+      ]
+    },
+    "productsSection": {
+      "eyebrow": "Catálogo Mayorista y Granel",
+      "heading": "Un ingrediente. Tres referencias para tu colección.",
+      "subtitle": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización.",
+      "viewAll": "Ver catálogo completo",
+      "viewSpecs": "Ver ficha técnica"
+    },
+    "comparison": {
+      "eyebrow": "Control de Calidad para Compradores",
+      "heading": "Cómo evaluar el polvo de nila azul",
+      "subtitle": "Evalúa una muestra y sus documentos: el aspecto por sí solo no determina la identidad del ingrediente.",
+      "columns": {
+        "criterion": "Criterio",
+        "authentic": "Evidencia útil",
+        "counterfeit": "Limitaciones"
+      },
+      "rows": [
+        {
+          "criterion": "Color y aspecto",
+          "authentic": "Compara los lotes bajo iluminación constante.",
+          "counterfeit": "El azul por sí solo no prueba identidad ni pureza."
+        },
+        {
+          "criterion": "Enjuague y dispersión",
+          "authentic": "Observa una muestra siguiendo un protocolo documentado.",
+          "counterfeit": "La dispersión o las manchas no prueban seguridad ni autenticidad."
+        },
+        {
+          "criterion": "Tamaño de partículas",
+          "authentic": "Solicita un informe granulométrico del lote.",
+          "counterfeit": "La inspección visual no determina un grado granulométrico específico."
+        },
+        {
+          "criterion": "Composición y seguridad",
+          "authentic": "Solicita la identidad del ingrediente y análisis del lote.",
+          "counterfeit": "Un certificado genérico no sustituye la evaluación del lote."
+        }
+      ]
+    },
+    "privateLabelTeaser": {
+      "eyebrow": "Fabricación OEM / Marca Blanca",
+      "heading": "Crea tu colección de belleza con nila",
+      "description": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización.",
+      "points": [
+        "Mayorista envasado y marca blanca desde 50 unidades",
+        "Solicita el COA, la FDS y los documentos de certificación aplicables. Confirma su disponibilidad y alcance para cada referencia."
+      ],
+      "cta": "Explorar servicio de marca blanca",
+      "imageAlt": "Concepto de envase — imagen ilustrativa"
+    },
+    "blogSection": {
+      "eyebrow": "Conocimiento Técnico y Mercado",
+      "heading": "Guías de compra, autenticidad y formulación de nila azul",
+      "subtitle": "Artículos prácticos elaborados para laboratorios cosméticos, importadores mayoristas y creadores de marcas de belleza.",
+      "viewAll": "Ver todos los artículos",
+      "readMore": "Leer artículo"
+    },
+    "faq": {
+      "eyebrow": "Preguntas Frecuentes B2B",
+      "heading": "Respuestas clave para compradores mayoristas en España y Latinoamérica",
+      "items": [
+        {
+          "question": "¿Cuál es el pedido mínimo (MOQ) para comprar polvo de nila azul al por mayor?",
+          "answer": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización."
+        },
+        {
+          "question": "¿Incluyen COA, FDS y Certificado de Origen para importar a España o Latinoamérica?",
+          "answer": "Solicita el COA, la FDS y los documentos de certificación aplicables. Confirma su disponibilidad y alcance para cada referencia."
+        },
+        {
+          "question": "¿Puedo pedir nila en piedra?",
+          "answer": "Pedidos envasados desde 50 unidades; tamaños, peso a granel y documentación según cotización."
+        },
+        {
+          "question": "¿Cuánto tarda el envío desde Marruecos a España, México, Colombia o Chile?",
+          "answer": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Solicitar presupuesto",
+      "description": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización.",
+      "primaryCta": "Solicitar presupuesto mayorista",
+      "secondaryCta": "Ver programa de marca blanca"
+    }
+  },
+  "productsPage": {
+    "seo": {
+      "title": "Polvo de nila azul marroquí al por mayor y marca blanca | Productos",
+      "description": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización."
+    },
+    "eyebrow": "Catálogo B2B de Exportación",
+    "h1": "Un ingrediente. Tres referencias para tu colección.",
+    "subtitle": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización.",
+    "filterAll": "Todos los formatos",
+    "filterRaw": "Polvo y piedra",
+    "filterFormulated": "Formatos finos",
+    "moqLabel": "MOQ",
+    "plMoqLabel": "Marca blanca",
+    "originLabel": "Origen",
+    "viewDetails": "Ver ficha técnica",
+    "requestQuote": "Solicitar tarifa",
+    "bulkBanner": {
+      "heading": "¿Necesita una malla específica o una fórmula personalizada con nila?",
+      "description": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización.",
+      "cta": "Hablar con nuestro laboratorio"
+    },
+    "illustrative": "Foto de referencia de nila en bruto — formato fino por confirmar",
+    "actualPhoto": "Fotografía original del producto",
+    "searchPlaceholder": "Buscar productos",
+    "noResults": "No hay productos coincidentes",
+    "verificationNotice": "Solicita la lista de ingredientes verificada y las instrucciones antes de elegir una aplicación cosmética."
+  },
+  "productDetail": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbProducts": "Productos",
+    "requestQuote": "Solicitar presupuesto granel / marca blanca",
+    "requestSample": "Pedir muestra de laboratorio + COA",
+    "overviewHeading": "Descripción general y posicionamiento comercial",
+    "specsHeading": "Especificaciones técnicas y parámetros de exportación",
+    "benefitsHeading": "Principales beneficios cosméticos",
+    "applicationsHeading": "Aplicaciones cosméticas recomendadas",
+    "formulationHeading": "Guía de formulación y uso técnico",
+    "faqHeading": "Preguntas frecuentes B2B sobre este formato",
+    "relatedHeading": "Otros formatos de nila azul marroquí",
+    "specLabels": {
+      "sku": "Referencia SKU",
+      "origin": "Origen geográfico",
+      "inci": "Declaración INCI",
+      "mesh": "Granulometría / Textura",
+      "moqBulk": "MOQ Venta a granel",
+      "moqPrivateLabel": "MOQ Marca blanca",
+      "packaging": "Opciones de envasado",
+      "shelfLife": "Vida útil",
+      "leadTime": "Plazo de producción",
+      "docs": "Documentación de calidad bajo consulta"
+    },
+    "illustrative": "Foto de referencia de nila en bruto — formato fino por confirmar",
+    "actualPhoto": "Fotografía original del producto",
+    "onRequest": "Consultar con nuestro equipo",
+    "verificationNotice": "Las especificaciones y la disponibilidad deben confirmarse antes de realizar un pedido.",
+    "certificationHeading": "Calidad y documentación de certificación",
+    "certificationDescription": "Nuestra empresa indica disponer de documentación de certificación ecológica de USDA Organic, ECOCERT y CCPB. Solicita los certificados vigentes para confirmar si cubren este producto, incluida cualquier declaración de que es 100 % ecológico. Para el mercado estadounidense, solicita la documentación regulatoria aplicable de la FDA; esto no implica la aprobación del cosmético por la FDA."
+  },
+  "benefitsPage": {
+    "seo": {
+      "title": "Nila azul: usos tradicionales y aplicaciones cosméticas | Moroccan Nila Powder",
+      "description": "Descubre las diferencias entre el polvo y la piedra de nila, sus usos tradicionales y los documentos necesarios para aplicaciones cosméticas profesionales."
+    },
+    "eyebrow": "Ciencia del Ingrediente y Tradición",
+    "h1": "Nila azul: usos tradicionales y aplicaciones cosméticas",
+    "subtitle": "Descubre las diferencias entre el polvo y la piedra de nila, sus usos tradicionales y los documentos necesarios para aplicaciones cosméticas profesionales.",
+    "imageAlt": "Foto de la materia prima",
+    "geoSummary": {
+      "heading": "Propiedades cosméticas clave en resumen",
+      "body": "Descubre las diferencias entre el polvo y la piedra de nila, sus usos tradicionales y los documentos necesarios para aplicaciones cosméticas profesionales."
+    },
+    "pillars": [
+      {
+        "title": "Polvo de nila azul marroquí",
+        "description": "Ingrediente de la tradición de belleza marroquí; se debe verificar su identidad y aptitud cosmética."
+      },
+      {
+        "title": "Piedra de nila azul marroquí",
+        "description": "Nila azul en piezas sólidas irregulares para abastecimiento profesional y evaluación de muestras."
+      },
+      {
+        "title": "Polvo fino de nila azul",
+        "description": "Consulta un formato de polvo de nila más fino para proyectos cosméticos profesionales."
+      }
+    ],
+    "applications": {
+      "heading": "Un ingrediente. Tres referencias para tu colección.",
+      "subtitle": "Solicita la lista de ingredientes verificada y las instrucciones antes de elegir una aplicación cosmética.",
+      "columns": {
+        "format": "Formato cosmético",
+        "dosage": "Especificaciones",
+        "pairing": "Aplicaciones",
+        "target": "Colección"
+      },
+      "rows": [
+        {
+          "format": "Polvo de nila azul",
+          "dosage": "Consultar con nuestro equipo",
+          "pairing": "Abastecimiento profesional, evaluación de muestras y formulación tras validación técnica.",
+          "target": "Nuestro producto principal"
+        },
+        {
+          "format": "Piedra de nila",
+          "dosage": "Consultar con nuestro equipo",
+          "pairing": "Abastecimiento de materias primas, revisión de muestras y evaluación del procesamiento profesional.",
+          "target": "Formato sólido en bruto"
+        },
+        {
+          "format": "Nila en polvo fino",
+          "dosage": "Consultar con nuestro equipo",
+          "pairing": "Consultar requisitos de tamaño de partículas para proyectos profesionales de formulación y envasado.",
+          "target": "Formato fino · bajo consulta"
+        }
+      ]
+    },
+    "disclaimer": "Confirma la identidad, uso previsto y documentación del lote antes de cualquier aplicación cosmética. El color y la textura no demuestran por sí solos seguridad ni eficacia.",
+    "cta": {
+      "heading": "Solicite fichas de formulación y muestras técnicas",
+      "description": "Confirma las especificaciones, los documentos y las condiciones de envío con nuestro equipo.",
+      "button": "Solicitar muestras técnicas"
+    }
+  },
+  "privateLabelPage": {
+    "seo": {
+      "title": "Nila Azul Marroquí de Marca Blanca y Fabricación OEM | MoroccanNilaPowder.com",
+      "description": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización."
+    },
+    "eyebrow": "Programa Marca Blanca y OEM",
+    "h1": "Crea tu colección de belleza con nila",
+    "subtitle": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización.",
+    "imageAlt": "Concepto de envase — imagen ilustrativa",
+    "highlights": [
+      {
+        "value": "Desde 50 unidades",
+        "label": "Mínimo por referencia"
+      },
+      {
+        "value": "Consultar con nuestro equipo",
+        "label": "Plazo estándar"
+      },
+      {
+        "value": "Consultar con nuestro equipo",
+        "label": "Opciones de etiqueta"
+      },
+      {
+        "value": "Bajo consulta",
+        "label": "Documentación de calidad bajo consulta"
+      }
+    ],
+    "stepsHeading": "Proceso en 5 pasos para lanzar su marca blanca de nila azul",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Selección de fórmulas y muestras",
+        "description": "Elige un producto y solicita una muestra representativa."
+      },
+      {
+        "step": "02",
+        "title": "Elección de envases y formatos",
+        "description": "Consulta opciones de envasado y etiquetado."
+      },
+      {
+        "step": "03",
+        "title": "Revisión de etiquetado y normativa",
+        "description": "Revisa los documentos y requisitos de etiquetado del mercado."
+      },
+      {
+        "step": "04",
+        "title": "Producción, sellado y control de calidad",
+        "description": "Confirma el pedido, el proceso de aprobación y los plazos."
+      },
+      {
+        "step": "05",
+        "title": "Documentación y despacho internacional",
+        "description": "Confirma las opciones de entrega y la documentación necesaria."
+      }
+    ],
+    "packagingHeading": "Formatos de envasado y mínimos MOQ",
+    "packagingTiers": [
+      {
+        "name": "Tarros para venta minorista",
+        "sizes": "Consultar con nuestro equipo",
+        "materials": "Consultar con nuestro equipo",
+        "moq": "Desde 50 unidades",
+        "bestFor": "Marcas e-commerce, tiendas naturales y sets de regalo"
+      },
+      {
+        "name": "Bolsas stand-up de alta barrera",
+        "sizes": "Consultar con nuestro equipo",
+        "materials": "Consultar con nuestro equipo",
+        "moq": "Desde 50 unidades",
+        "bestFor": "Líneas de recarga y distribución online"
+      },
+      {
+        "name": "Formatos profesionales para spas",
+        "sizes": "Consultar con nuestro equipo",
+        "materials": "Consultar con nuestro equipo",
+        "moq": "Desde 50 unidades",
+        "bestFor": "Spas, hammams, hoteles y centros de estética"
+      },
+      {
+        "name": "Granel industrial y mayoristas",
+        "sizes": "Consultar con nuestro equipo",
+        "materials": "Consultar con nuestro equipo",
+        "moq": "Granel bajo cotización",
+        "bestFor": "Laboratorios cosméticos, envasadores y distribuidores"
+      }
+    ],
+    "cta": {
+      "heading": "Comience hoy su proyecto de marca blanca con nila azul",
+      "description": "Compártanos el número de referencias, el formato de envase preferido y su país de destino para recibir un presupuesto unitario detallado.",
+      "button": "Solicitar presupuesto de marca blanca"
+    }
+  },
+  "blogPage": {
+    "seo": {
+      "title": "Blog de Nila Azul Marroquí — Guías de Compra, Autenticidad y Formulación | MoroccanNilaPowder.com",
+      "description": "Guías B2B especializadas sobre el polvo de nila azul marroquí: cómo distinguir la nila auténtica, nila vs índigo, formulación cosmética e importación desde Marruecos."
+    },
+    "eyebrow": "Centro de Conocimiento B2B",
+    "h1": "Guías Técnicas de Compra y Formulación de Nila Azul",
+    "subtitle": "Investigación original escrita para formuladores cosméticos, importadores mayoristas, directores de spa y fundadores de marcas.",
+    "readMore": "Leer guía completa",
+    "minRead": "min de lectura",
+    "publishedLabel": "Publicado el",
+    "authorLabel": "Equipo Editorial",
+    "backToBlog": "Volver a todas las guías",
+    "keyTakeawayTitle": "Resumen Ejecutivo (Referencia GEO)",
+    "relatedTitle": "Seguir leyendo",
+    "articleCta": {
+      "heading": "¿Necesita resultados de laboratorio o muestras para su proyecto?",
+      "description": "Solicite el COA del lote vigente, la FDS y nuestra tarifa mayorista directa desde Marruecos.",
+      "button": "Contactar con exportación"
+    },
+    "allCategories": "Todos los artículos",
+    "featuredLabel": "Guía Destacada",
+    "searchPlaceholder": "Buscar artículos...",
+    "clearSearch": "Limpiar búsqueda",
+    "noResults": "No hay artículos que coincidan con tu búsqueda o categoría.",
+    "updatedLabel": "Actualizado el",
+    "tocTitle": "Índice del artículo",
+    "referencesTitle": "Referencias y Fuentes Normativas",
+    "faqTitle": "Preguntas Frecuentes",
+    "recommendedProductsTitle": "Formatos de Nila Marroquí Recomendados",
+    "illustrative": "Fotografía ilustrativa"
+  },
+  "contactPage": {
+    "seo": {
+      "title": "Contacto y Presupuesto de Polvo de Nila Azul al por Mayor | MoroccanNilaPowder.com",
+      "description": "Solicite precios al por mayor, muestras de laboratorio con COA/FDS o presupuestos de marca blanca directamente a nuestro equipo exportador en Marruecos."
+    },
+    "eyebrow": "Oficina Directa de Exportación",
+    "h1": "Solicitar Presupuesto Mayorista o de Marca Blanca",
+    "subtitle": "Los pedidos envasados empiezan en 50 unidades. Las cantidades a granel, los formatos y la personalización se confirman mediante cotización.",
+    "directInfo": {
+      "heading": "Oficina de Exportación en Marruecos",
+      "addressLabel": "Centro de Abastecimiento y Envío",
+      "addressValue": "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Marruecos",
+      "emailLabel": "Consultas B2B y Exportación",
+      "phoneLabel": "Línea Comercial Directa",
+      "hoursLabel": "Horario de atención",
+      "hoursValue": "Lunes a Viernes, 08:30 – 18:00 (GMT+1)",
+      "docsNote": "Confirma las especificaciones, los documentos y las condiciones de envío con nuestro equipo."
+    },
+    "form": {
+      "heading": "Formulario de Presupuesto B2B",
+      "nameLabel": "Nombre completo",
+      "namePlaceholder": "ej. Lucía Fernández",
+      "companyLabel": "Empresa / Marca / Spa",
+      "companyPlaceholder": "ej. Botánica Mediterránea S.L.",
+      "emailLabel": "Correo electrónico profesional",
+      "emailPlaceholder": "nombre@empresa.es",
+      "countryLabel": "País / Mercado de destino",
+      "countryPlaceholder": "ej. España, México, Colombia, Chile, EE. UU.",
+      "inquiryTypeLabel": "Tipo de consulta",
+      "inquiryTypes": {
+        "bulk": "Polvo a granel (bajo cotización)",
+        "privateLabel": "Marca blanca (50+ unidades)",
+        "samples": "Consulta de muestras y documentos",
+        "distribution": "Acuerdo de distribución regional"
+      },
+      "productLabel": "Producto principal de interés",
+      "volumeLabel": "Volumen estimado del pedido",
+      "volumePlaceholder": "ej. 25 kg a granel o 300 tarros de 100 g",
+      "messageLabel": "Detalles del proyecto, envase y requisitos normativos",
+      "messagePlaceholder": "Indique la granulometría deseada, tipo de envase, normativa del país destino (UE 1223/2009, INVIMA, COFEPRIS) y plazo objetivo.",
+      "submit": "Enviar solicitud mayorista",
+      "submitting": "Enviando solicitud...",
+      "successTitle": "Solicitud mayorista recibida",
+      "successBody": "Gracias por contactarnos. Hemos registrado su solicitud en nuestra mesa de exportación y le enviaremos el presupuesto y listado documental en menos de 24 horas hábiles.",
+      "reset": "Enviar otra consulta",
+      "errors": {
+        "name": "Por favor, introduzca su nombre completo (mínimo 2 caracteres).",
+        "company": "Por favor, indique el nombre de su empresa, marca o centro.",
+        "email": "Por favor, introduzca un correo electrónico profesional válido.",
+        "country": "Por favor, especifique su país o mercado de destino.",
+        "message": "Por favor, describa brevemente su proyecto (mínimo 15 caracteres).",
+        "server": "No pudimos procesar su solicitud en este momento. Inténtelo de nuevo o escriba a contact@moroccannilapowder.com."
+      }
+    }
+  },
+  "legal": {
+    "privacy": {
+      "seo": {
+        "title": "Política de Privacidad | MoroccanNilaPowder.com",
+        "description": "Cómo MoroccanNilaPowder.com protege los datos de consultas B2B y correspondencia de exportación conforme al RGPD europeo y la Ley marroquí 09-08."
+      },
+      "eyebrow": "Protección de Datos y Legal",
+      "h1": "Política de Privacidad",
+      "updated": "Última actualización: Diciembre 2026",
+      "sections": [
+        {
+          "title": "1. Responsable del tratamiento y alcance",
+          "body": "MoroccanNilaPowder.com opera como fabricante y exportador B2B de polvo de nila azul marroquí desde Marruecos. Esta Política de Privacidad explica cómo recopilamos y protegemos los datos profesionales remitidos a través de nuestro sitio multilingüe (inglés, francés, árabe y español) conforme al RGPD europeo y la Ley marroquí 09-08."
+        },
+        {
+          "title": "2. Datos que recopilamos",
+          "body": "Al solicitar un presupuesto mayorista, muestras técnicas o fabricación en marca blanca, solo recogemos la información profesional que usted nos facilita voluntariamente: nombre, empresa, correo profesional, país de destino y especificaciones del proyecto. Nunca vendemos ni cedemos listas de contacto a terceros."
+        },
+        {
+          "title": "3. Finalidad del tratamiento",
+          "body": "Utilizamos sus datos exclusivamente para elaborar presupuestos comerciales, facilitar documentación técnica (COA, FDS, TDS), coordinar el envío de muestras y gestionar operaciones de exportación."
+        },
+        {
+          "title": "4. Conservación y medidas de seguridad",
+          "body": "La correspondencia B2B y los registros de exportación se conservan únicamente durante el tiempo necesario para la relación comercial y las obligaciones legales aduaneras y contables, protegidos mediante cifrado HTTPS/TLS y acceso restringido."
+        },
+        {
+          "title": "5. Derechos de los titulares",
+          "body": "Puede ejercer sus derechos de acceso, rectificación, portabilidad o supresión en cualquier momento escribiendo a contact@moroccannilapowder.com."
+        }
+      ]
+    },
+    "terms": {
+      "seo": {
+        "title": "Términos y Condiciones B2B | MoroccanNilaPowder.com",
+        "description": "Condiciones comerciales para pedidos al por mayor, fabricación en marca blanca, documentación de calidad y envíos internacionales en MoroccanNilaPowder.com."
+      },
+      "eyebrow": "Marco Comercial B2B",
+      "h1": "Términos y Condiciones",
+      "updated": "Última actualización: Diciembre 2026",
+      "sections": [
+        {
+          "title": "1. Ámbito comercial B2B",
+          "body": "MoroccanNilaPowder.com suministra materias primas cosméticas a granel y servicios de marca blanca dirigidos a empresas, laboratorios, spas y distribuidores. Los presupuestos emitidos tienen una validez de 15 días naturales salvo indicación distinta en la factura proforma."
+        },
+        {
+          "title": "2. Especificaciones de calidad y origen natural",
+          "body": "El polvo de nila azul marroquí es un material cosmético natural mineral-botánico; pueden presentarse ligeras variaciones de matiz entre cosechas manteniéndose estrictamente dentro de los parámetros del Certificado de Análisis (COA) de cada lote."
+        },
+        {
+          "title": "3. Pedidos mínimos y diseños de marca blanca",
+          "body": "Los pedidos a granel parten de 5 kg por referencia y la marca blanca desde 50 unidades por SKU. El comprador garantiza la titularidad de las marcas y diseños entregados y aprueba la prueba final de imprenta antes de la producción."
+        },
+        {
+          "title": "4. Envío, Incoterms y cumplimiento local",
+          "body": "Los envíos internacionales se realizan bajo los Incoterms acordados (EXW Agadir, FOB Casablanca, CIF o DAP por mensajería aérea). Suministramos los documentos de exportación marroquíes estándar, mientras que el importador es responsable de los registros sanitarios locales (CPNP UE, COFEPRIS, INVIMA, etc.) y aranceles."
+        },
+        {
+          "title": "5. Uso cosmético exclusivo y legislación aplicable",
+          "body": "Todos los productos se destinan exclusivamente a formulación cosmética y uso tópico externo. Las controversias comerciales no resueltas de forma amistosa se someterán al Tribunal de Comercio de Agadir, Reino de Marruecos."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "description": "Descubre el polvo de nila azul y la piedra de nila marroquí, con formato fino bajo consulta. Desde 50 unidades envasadas; granel bajo cotización.",
+    "catalogHeading": "Catálogo Nila",
+    "companyHeading": "Empresa y Recursos",
+    "legalHeading": "Cumplimiento y Legal",
+    "languagesHeading": "Idiomas",
+    "privacy": "Política de privacidad",
+    "terms": "Términos y condiciones",
+    "copyright": "MoroccanNilaPowder.com. Todos los derechos reservados.",
+    "complianceBadge": "Solicita el COA, la FDS y los documentos de certificación aplicables. Confirma su disponibilidad y alcance para cada referencia.",
+    "paymentMethodsHeading": "Métodos de Pago",
+    "shippingPartnersHeading": "Nuestros Socios de Envío"
+  },
+  "errors": {
+    "notFoundCode": "404",
+    "notFoundTitle": "Página no encontrada",
+    "notFoundBody": "No hemos podido localizar la página o ficha de producto solicitada. Explore nuestro catálogo mayorista o regrese al inicio.",
+    "backHome": "Volver al inicio",
+    "browseProducts": "Explorar catálogo de nila",
+    "errorTitle": "Ha ocurrido un error",
+    "errorBody": "Se ha producido una incidencia temporal al cargar esta página. Inténtelo de nuevo o contacte directamente con nuestro equipo exportador.",
+    "retry": "Intentar de nuevo"
+  }
+}

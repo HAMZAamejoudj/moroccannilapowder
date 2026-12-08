@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+    
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#EAE3D5"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#335BC4"/>
+      <stop offset="100%" stop-color="#162866"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E3DACB"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#162866" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+    <rect width="1200" height="675" fill="url(#bg)"/>
+    <rect x="0" y="475" width="1200" height="200" fill="#E3DACB"/>
+    <g filter="url(#shadow)">
+      <rect x="240" y="210" width="210" height="275" rx="18" fill="#FFFFFF" fill-opacity="0.82" stroke="#D4CBB8" stroke-width="2"/>
+      <rect x="250" y="310" width="190" height="165" rx="12" fill="#89A4EC" fill-opacity="0.68"/>
+      <path d="M510 385 C565 385 600 245 640 230 C680 245 715 385 770 385 Z" fill="url(#indigo)"/>
+      <rect x="470" y="385" width="340" height="36" rx="6" fill="#FAF8F4" stroke="#D4CBB8" stroke-width="2"/>
+      <rect x="850" y="275" width="140" height="210" rx="14" fill="url(#ceramic)" stroke="#D4CBB8" stroke-width="2"/>
+      <rect x="862" y="242" width="116" height="36" rx="8" fill="#162866"/>
+    </g>
+  </svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 48" width="110" height="48">
+    <rect width="110" height="48" rx="6" fill="#FFFFFF"/>
+    <path d="M16 18 L40 18 L34 30 L10 30 Z" fill="#F59E0B"/>
+    <text x="68" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="900" font-style="italic" fill="#1E3A8A">EMS</text>
+  </svg>

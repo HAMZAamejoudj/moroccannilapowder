@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 48" width="140" height="48">
+    <rect width="140" height="48" rx="6" fill="#FFFFFF"/>
+    <polygon points="18,16 30,24 18,32 18,26 24,24 18,22" fill="#009CDE"/>
+    <text x="82" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#0F172A">chronopost</text>
+  </svg>

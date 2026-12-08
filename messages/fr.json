@@ -1,0 +1,561 @@
+{
+  "site": {
+    "brandName": "Moroccan Nila Powder",
+    "brandShort": "Moroccan Nila",
+    "tagline": "Fournisseur Spécialisé de Poudre de Nila Bleue du Maroc en Gros & Marque Blanche",
+    "location": "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Maroc",
+    "email": "contact@moroccannilapowder.com",
+    "phone": "+212 633-760405",
+    "responseTime": "Confirmez les spécifications, les documents et les modalités de livraison auprès de notre équipe.",
+    "whatsappLabel": "WhatsApp B2B : +212 633-760405",
+    "whatsappFloat": "WhatsApp B2B"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "benefits": "Bienfaits",
+    "privateLabel": "Marque Blanche",
+    "blog": "Blog",
+    "contact": "Contact",
+    "requestQuote": "Demander un devis",
+    "languageLabel": "Choisir la langue",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "home": {
+    "seo": {
+      "title": "Poudre de Nila bleue du Maroc en gros et marque blanche | Moroccan Nila Powder",
+      "description": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis."
+    },
+    "hero": {
+      "eyebrow": "Export • Vrac • Marque Blanche",
+      "h1": "Poudre de Nila bleue du Maroc en gros et marque blanche",
+      "subtitle": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis.",
+      "primaryCta": "Demander un devis",
+      "secondaryCta": "Découvrir le catalogue",
+      "imageAlt": "Poudre bleue brute et morceaux de Nila dans un sachet bleu",
+      "whatsappCta": "Discuter sur WhatsApp",
+      "slides": [
+        {
+          "eyebrow": "Vente en gros conditionnée et marque blanche dès 50 pièces",
+          "title": "Poudre de Nila bleue du Maroc en gros et marque blanche",
+          "description": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis.",
+          "image": "/images/catalog/raw-blue-nila-powder.webp",
+          "imageAlt": "Poudre bleue brute et morceaux de Nila dans un sachet bleu"
+        },
+        {
+          "eyebrow": "Format brut solide",
+          "title": "Pierre de Nila bleue du Maroc",
+          "description": "Nila bleue sous forme de pierres irrégulières, pour le sourcing professionnel et l’évaluation d’échantillons.",
+          "image": "/images/original-nila/blue-nila-stone-cloth.webp",
+          "imageAlt": "Photographie fournie de pierres de Nila bleue sur fond blanc"
+        }
+      ],
+      "pause": "Mettre en pause",
+      "play": "Lancer le diaporama",
+      "previous": "Diapositive précédente",
+      "next": "Diapositive suivante",
+      "slide": "Diapositive"
+    },
+    "geoAnswer": {
+      "eyebrow": "Notre ingrédient signature",
+      "heading": "Qu'est-ce que l'authentique poudre de Nila bleue du Maroc ?",
+      "body": "La Nila désigne des matières bleues commercialisées dans les traditions de beauté marocaines. La composition peut varier : vérifiez l’identité et la compatibilité cosmétique avant l’achat."
+    },
+    "trust": {
+      "heading": "Vente en gros conditionnée et marque blanche dès 50 pièces",
+      "subtitle": "Demandez le COA, la FDS et les justificatifs de certification applicables. Leur disponibilité et leur périmètre doivent être confirmés pour chaque référence.",
+      "items": [
+        {
+          "title": "Commandes dès 50 pièces conditionnées",
+          "description": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis."
+        },
+        {
+          "title": "Trois références complémentaires",
+          "description": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis."
+        },
+        {
+          "title": "Documents qualité sur demande",
+          "description": "Demandez le COA, la FDS et les justificatifs de certification applicables. Leur disponibilité et leur périmètre doivent être confirmés pour chaque référence."
+        },
+        {
+          "title": "Conditionnement et étiquetage sur devis",
+          "description": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis."
+        }
+      ]
+    },
+    "productsSection": {
+      "eyebrow": "Gamme Grossiste & Vrac",
+      "heading": "Un ingrédient. Trois références pour votre gamme.",
+      "subtitle": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis.",
+      "viewAll": "Voir tout le catalogue",
+      "viewSpecs": "Voir la fiche technique"
+    },
+    "comparison": {
+      "eyebrow": "Vérification Qualité Acheteur",
+      "heading": "Comment évaluer la poudre de Nila bleue",
+      "subtitle": "Évaluez un échantillon et ses documents : l’apparence seule ne suffit pas à identifier un ingrédient.",
+      "columns": {
+        "criterion": "Critère",
+        "authentic": "Éléments utiles",
+        "counterfeit": "Limites"
+      },
+      "rows": [
+        {
+          "criterion": "Couleur et aspect",
+          "authentic": "Comparez les lots sous un éclairage constant.",
+          "counterfeit": "La couleur bleue ne prouve ni identité ni pureté."
+        },
+        {
+          "criterion": "Rinçage et dispersion",
+          "authentic": "Observez un échantillon selon un protocole documenté.",
+          "counterfeit": "La dispersion ou les traces ne prouvent ni sécurité ni authenticité."
+        },
+        {
+          "criterion": "Granulométrie",
+          "authentic": "Demandez un rapport granulométrique propre au lot.",
+          "counterfeit": "L’inspection visuelle ne permet pas de déterminer un grade granulométrique précis."
+        },
+        {
+          "criterion": "Composition et sécurité",
+          "authentic": "Demandez l’identité de l’ingrédient et les analyses du lot.",
+          "counterfeit": "Un certificat générique ne remplace pas une évaluation du lot."
+        }
+      ]
+    },
+    "privateLabelTeaser": {
+      "eyebrow": "Façonnage & Marque Privée",
+      "heading": "Créez votre gamme de soins à la Nila",
+      "description": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis.",
+      "points": [
+        "Vente en gros conditionnée et marque blanche dès 50 pièces",
+        "Demandez le COA, la FDS et les justificatifs de certification applicables. Leur disponibilité et leur périmètre doivent être confirmés pour chaque référence."
+      ],
+      "cta": "Découvrir la marque blanche",
+      "imageAlt": "Concept de packaging — image illustrative"
+    },
+    "blogSection": {
+      "eyebrow": "Expertise & Réglementation",
+      "heading": "Guides d'achat et de formulation autour du Nila bleu",
+      "subtitle": "Analyses techniques destinées aux formulateurs, grossistes, instituts de beauté et créateurs de marques cosmétiques.",
+      "viewAll": "Tous les articles",
+      "readMore": "Lire le guide"
+    },
+    "faq": {
+      "eyebrow": "Questions Fréquentes B2B",
+      "heading": "Réponses clés pour les acheteurs professionnels francophones",
+      "items": [
+        {
+          "question": "Quel est le minimum de commande (MOQ) pour acheter la poudre de Nila en gros ?",
+          "answer": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis."
+        },
+        {
+          "question": "Fournissez-vous les documents nécessaires à la mise sur le marché en France et en Europe ?",
+          "answer": "Demandez le COA, la FDS et les justificatifs de certification applicables. Leur disponibilité et leur périmètre doivent être confirmés pour chaque référence."
+        },
+        {
+          "question": "Puis-je commander la Nila sous forme de pierres ?",
+          "answer": "Dès 50 pièces conditionnées ; dimensions, poids en vrac et documents confirmés par devis."
+        },
+        {
+          "question": "Quels sont vos délais de livraison vers la France, la Belgique, la Suisse et le Canada ?",
+          "answer": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis."
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Demander un devis",
+      "description": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis.",
+      "primaryCta": "Demander un devis grossiste",
+      "secondaryCta": "Explorer la marque blanche"
+    }
+  },
+  "productsPage": {
+    "seo": {
+      "title": "Poudre de Nila bleue du Maroc en gros et marque blanche | Produits",
+      "description": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis."
+    },
+    "eyebrow": "Catalogue Professionnel B2B",
+    "h1": "Un ingrédient. Trois références pour votre gamme.",
+    "subtitle": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis.",
+    "filterAll": "Tous les formats",
+    "filterRaw": "Poudre et pierre",
+    "filterFormulated": "Formats fins",
+    "moqLabel": "MOQ",
+    "plMoqLabel": "Marque blanche",
+    "originLabel": "Origine",
+    "viewDetails": "Fiche technique complète",
+    "requestQuote": "Demander un tarif",
+    "bulkBanner": {
+      "heading": "Besoin d'une granulométrie spécifique ou d'une formule sur mesure ?",
+      "description": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis.",
+      "cta": "Contacter notre laboratoire"
+    },
+    "illustrative": "Photo de référence de Nila brute — format fin à confirmer",
+    "actualPhoto": "Photo originale du produit",
+    "searchPlaceholder": "Rechercher des produits",
+    "noResults": "Aucun produit trouvé",
+    "verificationNotice": "Demandez la liste vérifiée des ingrédients et le mode d’emploi avant de choisir une application cosmétique."
+  },
+  "productDetail": {
+    "breadcrumbHome": "Accueil",
+    "breadcrumbProducts": "Produits",
+    "requestQuote": "Demander un devis gros / marque blanche",
+    "requestSample": "Commander un échantillon + COA",
+    "overviewHeading": "Présentation & positionnement commercial",
+    "specsHeading": "Caractéristiques techniques & paramètres export",
+    "benefitsHeading": "Bienfaits cosmétiques clés",
+    "applicationsHeading": "Applications cosmétiques recommandées",
+    "formulationHeading": "Conseils de formulation & mise en œuvre",
+    "faqHeading": "Questions B2B sur cette référence",
+    "relatedHeading": "Autres formats de Nila marocain",
+    "specLabels": {
+      "sku": "Référence SKU",
+      "origin": "Origine géographique",
+      "inci": "Déclaration INCI",
+      "mesh": "Granulométrie / Texture",
+      "moqBulk": "MOQ Vente en vrac",
+      "moqPrivateLabel": "MOQ Marque blanche",
+      "packaging": "Conditionnements disponibles",
+      "shelfLife": "Durée de conservation",
+      "leadTime": "Délai de fabrication",
+      "docs": "Documents qualité sur demande"
+    },
+    "illustrative": "Photo de référence de Nila brute — format fin à confirmer",
+    "actualPhoto": "Photo originale du produit",
+    "onRequest": "À confirmer auprès de notre équipe",
+    "verificationNotice": "Les caractéristiques techniques et la disponibilité doivent être confirmées avant toute commande.",
+    "certificationHeading": "Qualité et documents de certification",
+    "certificationDescription": "Notre entreprise indique disposer de documents de certification biologique USDA Organic, ECOCERT et CCPB. Demandez les certificats en cours de validité pour vérifier si cette référence est couverte, y compris toute allégation « 100 % biologique ». Pour le marché américain, demandez les documents réglementaires FDA applicables ; cela ne signifie pas que le produit cosmétique est approuvé par la FDA."
+  },
+  "benefitsPage": {
+    "seo": {
+      "title": "Nila bleue : usages traditionnels et applications cosmétiques | Moroccan Nila Powder",
+      "description": "Découvrez les différences entre la poudre et la pierre de Nila, les usages traditionnels et les documents nécessaires aux applications cosmétiques professionnelles."
+    },
+    "eyebrow": "Science de l'Ingrédient & Patrimoine",
+    "h1": "Nila bleue : usages traditionnels et applications cosmétiques",
+    "subtitle": "Découvrez les différences entre la poudre et la pierre de Nila, les usages traditionnels et les documents nécessaires aux applications cosmétiques professionnelles.",
+    "imageAlt": "Photo de la matière première",
+    "geoSummary": {
+      "heading": "Propriétés cosmétiques essentielles en un coup d'œil",
+      "body": "Découvrez les différences entre la poudre et la pierre de Nila, les usages traditionnels et les documents nécessaires aux applications cosmétiques professionnelles."
+    },
+    "pillars": [
+      {
+        "title": "Poudre de Nila bleue du Maroc",
+        "description": "Ingrédient des traditions de beauté marocaines ; son identité et son aptitude à l’usage cosmétique doivent être vérifiées."
+      },
+      {
+        "title": "Pierre de Nila bleue du Maroc",
+        "description": "Nila bleue sous forme de pierres irrégulières, pour le sourcing professionnel et l’évaluation d’échantillons."
+      },
+      {
+        "title": "Poudre fine de Nila bleue",
+        "description": "Renseignez-vous sur un format de poudre de Nila plus fine pour vos projets cosmétiques professionnels."
+      }
+    ],
+    "applications": {
+      "heading": "Un ingrédient. Trois références pour votre gamme.",
+      "subtitle": "Demandez la liste vérifiée des ingrédients et le mode d’emploi avant de choisir une application cosmétique.",
+      "columns": {
+        "format": "Type de produit",
+        "dosage": "Spécifications",
+        "pairing": "Applications",
+        "target": "Gamme"
+      },
+      "rows": [
+        {
+          "format": "Poudre de Nila bleue",
+          "dosage": "À confirmer auprès de notre équipe",
+          "pairing": "Approvisionnement professionnel, évaluation d’échantillons et formulation après validation technique.",
+          "target": "Notre produit signature"
+        },
+        {
+          "format": "Pierre de Nila",
+          "dosage": "À confirmer auprès de notre équipe",
+          "pairing": "Sourcing de matière première, examen d’échantillons et évaluation de la transformation professionnelle.",
+          "target": "Format brut solide"
+        },
+        {
+          "format": "Nila en poudre fine",
+          "dosage": "À confirmer auprès de notre équipe",
+          "pairing": "Étudier les besoins de granulométrie pour les projets de formulation et de conditionnement.",
+          "target": "Format fin · sur demande"
+        }
+      ]
+    },
+    "disclaimer": "Confirmez l’identité, l’usage prévu et les documents du lot avant toute application cosmétique. La couleur et la texture seules ne prouvent ni la sécurité ni l’efficacité.",
+    "cta": {
+      "heading": "Recevez nos fiches de formulation et échantillons",
+      "description": "Confirmez les spécifications, les documents et les modalités de livraison auprès de notre équipe.",
+      "button": "Commander des échantillons"
+    }
+  },
+  "privateLabelPage": {
+    "seo": {
+      "title": "Nila Marocaine en Marque Blanche & Façonnage Cosmétique | MoroccanNilaPowder.com",
+      "description": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis."
+    },
+    "eyebrow": "Programme Marque Blanche & OEM",
+    "h1": "Créez votre gamme de soins à la Nila",
+    "subtitle": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis.",
+    "imageAlt": "Concept de packaging — image illustrative",
+    "highlights": [
+      {
+        "value": "À partir de 50 pièces",
+        "label": "Minimum par référence"
+      },
+      {
+        "value": "À confirmer auprès de notre équipe",
+        "label": "Délai de fabrication"
+      },
+      {
+        "value": "À confirmer auprès de notre équipe",
+        "label": "Options d’étiquetage"
+      },
+      {
+        "value": "Sur demande",
+        "label": "Documents qualité sur demande"
+      }
+    ],
+    "stepsHeading": "Votre lancement en marque blanche en 5 étapes maîtrisées",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Sélection des formules & échantillonnage",
+        "description": "Choisissez un produit et demandez un échantillon représentatif."
+      },
+      {
+        "step": "02",
+        "title": "Choix des contenants & packagings",
+        "description": "Discutez des options de conditionnement et d’étiquetage."
+      },
+      {
+        "step": "03",
+        "title": "Validation étiquetage & réglementation",
+        "description": "Vérifiez les documents et les exigences de votre marché."
+      },
+      {
+        "step": "04",
+        "title": "Production, operculage & contrôle qualité",
+        "description": "Confirmez la commande, le processus de validation et les délais."
+      },
+      {
+        "step": "05",
+        "title": "Dossier export & livraison internationale",
+        "description": "Confirmez les options de livraison et les documents nécessaires."
+      }
+    ],
+    "packagingHeading": "Formats de conditionnement & seuils MOQ",
+    "packagingTiers": [
+      {
+        "name": "Pots vente au détail",
+        "sizes": "À confirmer auprès de notre équipe",
+        "materials": "À confirmer auprès de notre équipe",
+        "moq": "À partir de 50 pièces",
+        "bestFor": "Marques e-commerce, concept-stores & coffrets cadeaux"
+      },
+      {
+        "name": "Sachets doypack haute barrière",
+        "sizes": "À confirmer auprès de notre équipe",
+        "materials": "À confirmer auprès de notre équipe",
+        "moq": "À partir de 50 pièces",
+        "bestFor": "Recharges clean beauty & distribution spécialisée"
+      },
+      {
+        "name": "Formats cabines & spas",
+        "sizes": "À confirmer auprès de notre équipe",
+        "materials": "À confirmer auprès de notre équipe",
+        "moq": "À partir de 50 pièces",
+        "bestFor": "Hammams, spas hôteliers & instituts de beauté"
+      },
+      {
+        "name": "Vrac industriel & grossistes",
+        "sizes": "À confirmer auprès de notre équipe",
+        "materials": "À confirmer auprès de notre équipe",
+        "moq": "Vrac sur devis",
+        "bestFor": "Laboratoires, façonniers & distributeurs régionaux"
+      }
+    ],
+    "cta": {
+      "heading": "Lancez votre projet Nila en marque blanche",
+      "description": "Partagez vos références cibles, formats de pots et pays de commercialisation pour obtenir un chiffrage précis par unité.",
+      "button": "Demander un devis marque blanche"
+    }
+  },
+  "blogPage": {
+    "seo": {
+      "title": "Journal du Nila Marocain — Sourcing, Authenticité & Formulation | MoroccanNilaPowder.com",
+      "description": "Articles techniques B2B sur la poudre de Nila bleue du Maroc : reconnaître le vrai Nila, Nila vs indigo, formulation cosmétique et réglementation export UE."
+    },
+    "eyebrow": "Centre de Ressources B2B",
+    "h1": "Journal Technique : Sourcing, Qualité & Formulation du Nila",
+    "subtitle": "Études de fond conçues pour les laboratoires cosmétiques, importateurs, spas et créateurs de marques naturelles.",
+    "readMore": "Lire le guide complet",
+    "minRead": "min de lecture",
+    "publishedLabel": "Publié le",
+    "authorLabel": "Équipe Rédactionnelle",
+    "backToBlog": "Retour aux articles",
+    "keyTakeawayTitle": "Synthèse Expert (Repère GEO)",
+    "relatedTitle": "Poursuivre la lecture",
+    "articleCta": {
+      "heading": "Besoin d'un COA ou d'échantillons pour valider votre sourcing ?",
+      "description": "Demandez nos analyses de lot en cours, nos fiches de sécurité et notre grille tarifaire grossiste.",
+      "button": "Contacter le service export"
+    },
+    "allCategories": "Tous les articles",
+    "featuredLabel": "Guide à la une",
+    "searchPlaceholder": "Rechercher un article...",
+    "clearSearch": "Effacer la recherche",
+    "noResults": "Aucun article ne correspond à votre recherche ou catégorie.",
+    "updatedLabel": "Mis à jour le",
+    "tocTitle": "Sommaire de l’article",
+    "referencesTitle": "Références & Sources Réglementaires",
+    "faqTitle": "Questions Fréquentes",
+    "recommendedProductsTitle": "Formats de Nila Marocain Recommandés",
+    "illustrative": "Photographie illustrative"
+  },
+  "contactPage": {
+    "seo": {
+      "title": "Contact & Devis Grossiste Poudre de Nila du Maroc | MoroccanNilaPowder.com",
+      "description": "Demandez un tarif de gros, des échantillons laboratoire avec COA/FDS ou un devis en marque blanche directement auprès de notre équipe export au Maroc."
+    },
+    "eyebrow": "Bureau Export Direct Maroc",
+    "h1": "Demander un Devis Grossiste ou Marque Blanche",
+    "subtitle": "Les commandes conditionnées commencent à 50 pièces. Les quantités en vrac, les formats et la personnalisation sont confirmés par devis.",
+    "directInfo": {
+      "heading": "Bureau Export Maroc",
+      "addressLabel": "Pôle Sourcing & Expédition",
+      "addressValue": "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Maroc",
+      "emailLabel": "Demandes Export & B2B",
+      "phoneLabel": "Ligne Professionnelle",
+      "hoursLabel": "Horaires d'ouverture",
+      "hoursValue": "Lundi – Vendredi, 08h30 – 18h00 (GMT+1)",
+      "docsNote": "Confirmez les spécifications, les documents et les modalités de livraison auprès de notre équipe."
+    },
+    "form": {
+      "heading": "Formulaire de Devis Professionnel",
+      "nameLabel": "Nom complet",
+      "namePlaceholder": "ex. Claire Moreau",
+      "companyLabel": "Société / Marque / Institut",
+      "companyPlaceholder": "ex. Maison Atlas Beauté SAS",
+      "emailLabel": "E-mail professionnel",
+      "emailPlaceholder": "nom@entreprise.fr",
+      "countryLabel": "Pays / Marché de destination",
+      "countryPlaceholder": "ex. France, Belgique, Suisse, Canada, Maroc",
+      "inquiryTypeLabel": "Nature de la demande",
+      "inquiryTypes": {
+        "bulk": "Poudre en vrac (sur devis)",
+        "privateLabel": "Marque blanche (dès 50 pièces)",
+        "samples": "Demande d’échantillons et de documents",
+        "distribution": "Partenariat distribution régionale"
+      },
+      "productLabel": "Produit principal recherché",
+      "volumeLabel": "Quantité estimée",
+      "volumePlaceholder": "ex. 25 kg en vrac ou 300 pots de 100 g",
+      "messageLabel": "Détails du projet, packaging & exigences réglementaires",
+      "messagePlaceholder": "Précisez la granulométrie, le contenant souhaité, la conformité visée (UE 1223/2009, Canada, etc.) et votre calendrier.",
+      "submit": "Envoyer ma demande de devis",
+      "submitting": "Envoi en cours...",
+      "successTitle": "Demande de devis bien enregistrée",
+      "successBody": "Merci pour votre message. Notre équipe export a bien reçu votre demande et vous adressera une offre chiffrée ainsi que la liste des documents sous 24 heures ouvrées.",
+      "reset": "Envoyer une autre demande",
+      "errors": {
+        "name": "Veuillez indiquer votre nom complet (au moins 2 caractères).",
+        "company": "Veuillez renseigner le nom de votre société, marque ou institut.",
+        "email": "Veuillez saisir une adresse e-mail professionnelle valide.",
+        "country": "Veuillez préciser le pays ou marché de destination.",
+        "message": "Veuillez décrire brièvement votre besoin (au moins 15 caractères).",
+        "server": "Impossible d'envoyer votre demande pour le moment. Réessayez ou écrivez à contact@moroccannilapowder.com."
+      }
+    }
+  },
+  "legal": {
+    "privacy": {
+      "seo": {
+        "title": "Politique de Confidentialité | MoroccanNilaPowder.com",
+        "description": "Politique de protection des données B2B de MoroccanNilaPowder.com conforme au RGPD européen et à la loi marocaine 09-08."
+      },
+      "eyebrow": "Mentions & Données Personnelles",
+      "h1": "Politique de Confidentialité",
+      "updated": "Dernière mise à jour : Décembre 2026",
+      "sections": [
+        {
+          "title": "1. Responsable du traitement et champ d'application",
+          "body": "MoroccanNilaPowder.com est un fournisseur et fabricant B2B de poudre de Nila bleue basé au Maroc. La présente politique détaille la collecte et la protection de vos données professionnelles sur notre site multilingue (anglais, français, arabe, espagnol), en conformité avec le RGPD européen et la loi marocaine n° 09-08."
+        },
+        {
+          "title": "2. Données collectées",
+          "body": "Lors d'une demande de devis, d'échantillons ou de marque blanche, nous collectons uniquement les coordonnées professionnelles que vous transmettez volontairement : nom, société, e-mail professionnel, pays de livraison et cahier des charges. Nous ne revendons ni ne louons aucune base de contacts."
+        },
+        {
+          "title": "3. Finalités du traitement",
+          "body": "Vos données sont traitées exclusivement pour établir des devis commerciaux, fournir les dossiers techniques (COA, FDS, FT), organiser l'envoi d'échantillons et assurer le suivi logistique de vos commandes export."
+        },
+        {
+          "title": "4. Conservation et sécurité",
+          "body": "Les échanges commerciaux et pièces export sont conservés uniquement pendant la durée nécessaire à la relation commerciale et aux obligations douanières et comptables légales, sous protocole chiffré HTTPS/TLS et accès restreint."
+        },
+        {
+          "title": "5. Vos droits",
+          "body": "Vous disposez d'un droit d'accès, de rectification, de portabilité et d'effacement de vos données en écrivant à contact@moroccannilapowder.com."
+        }
+      ]
+    },
+    "terms": {
+      "seo": {
+        "title": "Conditions Générales de Vente B2B | MoroccanNilaPowder.com",
+        "description": "Conditions commerciales régissant les commandes en gros, le façonnage en marque blanche, la documentation qualité et les expéditions export sur MoroccanNilaPowder.com."
+      },
+      "eyebrow": "Cadre Commercial B2B",
+      "h1": "Conditions Générales",
+      "updated": "Dernière mise à jour : Décembre 2026",
+      "sections": [
+        {
+          "title": "1. Objet et clientèle professionnelle",
+          "body": "MoroccanNilaPowder.com commercialise des matières premières cosmétiques en vrac et des prestations de marque blanche à destination des professionnels (marques, laboratoires, spas, distributeurs). Nos devis sont valables 15 jours calendaires sauf mention contraire sur la facture proforma."
+        },
+        {
+          "title": "2. Spécifications qualité et naturalité",
+          "body": "La poudre de Nila bleue du Maroc étant d'origine minérale-végétale naturelle, de légères nuances chromatiques peuvent exister d'une récolte à l'autre tout en respectant strictement les tolérances du Certificat d'Analyse (COA) de chaque lot."
+        },
+        {
+          "title": "3. Quantités minimales et responsabilité graphique",
+          "body": "Les commandes en vrac débutent à 5 kg par référence et la marque blanche à 50 unités par SKU. Le client garantit détenir tous les droits sur les marques et visuels fournis et valide le bon à tirer avant impression."
+        },
+        {
+          "title": "4. Expédition, Incoterms et conformité locale",
+          "body": "Les expéditions s'effectuent selon l'Incoterm convenu (EXW Agadir, FOB Casablanca, CIF ou DAP express). Nous fournissons les pièces export marocaines (facture, liste de colisage, Certificat d'Origine, COA, FDS) ; l'importateur demeure responsable des notifications réglementaires locales (CPNP UE, Santé Canada, etc.) et droits de douane."
+        },
+        {
+          "title": "5. Usage cosmétique exclusif et droit applicable",
+          "body": "Nos produits sont strictement destinés à la formulation cosmétique et à un usage externe. Tout litige commercial non résolu à l'amiable relève du Tribunal de Commerce d'Agadir, Royaume du Maroc."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "description": "Découvrez la poudre de Nila bleue et la pierre de Nila du Maroc, avec un format fin sur demande. Dès 50 pièces conditionnées ; vrac sur devis.",
+    "catalogHeading": "Catalogue Nila",
+    "companyHeading": "Entreprise & Guides",
+    "legalHeading": "Conformité & Mentions",
+    "languagesHeading": "Langues",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales",
+    "copyright": "MoroccanNilaPowder.com. Tous droits réservés.",
+    "complianceBadge": "Demandez le COA, la FDS et les justificatifs de certification applicables. Leur disponibilité et leur périmètre doivent être confirmés pour chaque référence.",
+    "paymentMethodsHeading": "Modes de Paiement",
+    "shippingPartnersHeading": "Nos Partenaires Logistiques"
+  },
+  "errors": {
+    "notFoundCode": "404",
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page ou la fiche produit recherchée n'existe pas ou a été déplacée. Consultez notre catalogue grossiste ou revenez à l'accueil.",
+    "backHome": "Retour à l'accueil",
+    "browseProducts": "Voir le catalogue Nila",
+    "errorTitle": "Une erreur est survenue",
+    "errorBody": "Un incident temporaire empêche l'affichage de cette page. Veuillez réessayer ou contacter notre bureau export.",
+    "retry": "Réessayer"
+  }
+}

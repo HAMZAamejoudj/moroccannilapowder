@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+    
+  <defs>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.045 0" in="noise" result="softNoise"/>
+      <feComposite operator="in" in="softNoise" in2="SourceGraphic" result="clipped"/>
+      <feBlend mode="multiply" in="SourceGraphic" in2="clipped"/>
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#162866" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="limestone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#EAE3D5"/>
+    </linearGradient>
+    <linearGradient id="indigoDeep" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#335BC4"/>
+      <stop offset="55%" stop-color="#1E3888"/>
+      <stop offset="100%" stop-color="#0E1B47"/>
+    </linearGradient>
+    <linearGradient id="indigoSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6A89DC"/>
+      <stop offset="55%" stop-color="#335BC4"/>
+      <stop offset="100%" stop-color="#162866"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E3DACB"/>
+    </linearGradient>
+    <linearGradient id="amberGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A66D36"/>
+      <stop offset="50%" stop-color="#75471D"/>
+      <stop offset="100%" stop-color="#4A2B10"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8A565"/>
+      <stop offset="50%" stop-color="#99743A"/>
+      <stop offset="100%" stop-color="#DFC48C"/>
+    </linearGradient>
+    <linearGradient id="kraft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7C3A3"/>
+      <stop offset="100%" stop-color="#B9A079"/>
+    </linearGradient>
+    <pattern id="zelligeGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#99743A" stroke-opacity="0.10" stroke-width="1"/>
+      <circle cx="30" cy="30" r="2.2" fill="#99743A" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+    <rect width="1200" height="675" fill="url(#limestone)"/>
+    <rect width="1200" height="675" fill="url(#zelligeGrid)"/>
+    <rect x="0" y="475" width="1200" height="200" fill="#E6DFD2"/>
+    <line x1="0" y1="475" x2="1200" y2="475" stroke="#D4CBB8" stroke-width="1.5"/>
+    <!-- Folded natural cream linen towel (left) -->
+    <g filter="url(#softShadow)">
+      <rect x="135" y="415" width="290" height="58" rx="14" fill="#FAF8F4" stroke="#D4CBB8" stroke-width="2"/>
+      <rect x="148" y="468" width="290" height="54" rx="14" fill="#EFE8DC" stroke="#D4CBB8" stroke-width="2"/>
+    </g>
+    <!-- Travertine mortar and pestle with royal blue Nila (center) -->
+    <g filter="url(#softShadow)">
+      <!-- Pestle -->
+      <g transform="translate(625, 195) rotate(28)">
+        <rect x="0" y="0" width="38" height="190" rx="19" fill="#DDD3C2" stroke="#C5B9A3" stroke-width="2"/>
+        <ellipse cx="19" cy="176" rx="18" ry="12" fill="#2748A8"/>
+      </g>
+      <path d="M465 342 Q480 518 615 518 Q750 518 765 342 Z" fill="url(#ceramic)" stroke="#D4CBB8" stroke-width="2"/>
+      <ellipse cx="615" cy="342" rx="150" ry="26" fill="#162866"/>
+      <path d="M495 340 Q555 238 615 224 Q675 238 735 340 Q675 360 615 360 Q555 360 495 340 Z" fill="url(#indigoDeep)"/>
+    </g>
+    <!-- Rose hydrosol clear glass bottle (right) -->
+    <g filter="url(#softShadow)">
+      <rect x="855" y="240" width="126" height="275" rx="22" fill="#FFFFFF" fill-opacity="0.72" stroke="#D4CBB8" stroke-width="2"/>
+      <rect x="863" y="330" width="110" height="176" rx="16" fill="#F2DCE0" fill-opacity="0.65"/>
+      <rect x="892" y="195" width="52" height="48" rx="6" fill="#FAF8F4" stroke="#D4CBB8" stroke-width="2"/>
+      <rect x="898" y="168" width="40" height="30" rx="6" fill="url(#brass)"/>
+    </g>
+  </svg>

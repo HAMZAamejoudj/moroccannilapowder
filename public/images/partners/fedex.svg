@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 48" width="120" height="48">
+    <rect width="120" height="48" rx="6" fill="#FFFFFF"/>
+    <text x="60" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="-0.8">
+      <tspan fill="#4D148C">Fed</tspan><tspan fill="#FF6600">Ex</tspan>
+    </text>
+  </svg>

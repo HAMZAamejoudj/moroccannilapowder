@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+    
+  <defs>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.045 0" in="noise" result="softNoise"/>
+      <feComposite operator="in" in="softNoise" in2="SourceGraphic" result="clipped"/>
+      <feBlend mode="multiply" in="SourceGraphic" in2="clipped"/>
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#162866" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="limestone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F5EE"/>
+      <stop offset="100%" stop-color="#EAE3D5"/>
+    </linearGradient>
+    <linearGradient id="indigoDeep" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#335BC4"/>
+      <stop offset="55%" stop-color="#1E3888"/>
+      <stop offset="100%" stop-color="#0E1B47"/>
+    </linearGradient>
+    <linearGradient id="indigoSoft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6A89DC"/>
+      <stop offset="55%" stop-color="#335BC4"/>
+      <stop offset="100%" stop-color="#162866"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E3DACB"/>
+    </linearGradient>
+    <linearGradient id="amberGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A66D36"/>
+      <stop offset="50%" stop-color="#75471D"/>
+      <stop offset="100%" stop-color="#4A2B10"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C8A565"/>
+      <stop offset="50%" stop-color="#99743A"/>
+      <stop offset="100%" stop-color="#DFC48C"/>
+    </linearGradient>
+    <linearGradient id="kraft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7C3A3"/>
+      <stop offset="100%" stop-color="#B9A079"/>
+    </linearGradient>
+    <pattern id="zelligeGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#99743A" stroke-opacity="0.10" stroke-width="1"/>
+      <circle cx="30" cy="30" r="2.2" fill="#99743A" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+    <rect width="800" height="600" fill="url(#limestone)"/>
+    <rect width="800" height="600" fill="url(#zelligeGrid)"/>
+    <rect x="0" y="425" width="800" height="175" fill="#E6DFD2"/>
+    <ellipse cx="400" cy="466" rx="205" ry="28" fill="#162866" fill-opacity="0.12"/>
+    <!-- Argan oil amber glass dropper bottle behind right -->
+    <g filter="url(#softShadow)">
+      <rect x="540" y="210" width="96" height="218" rx="14" fill="url(#amberGlass)"/>
+      <rect x="568" y="172" width="40" height="42" rx="4" fill="#161A25"/>
+      <rect x="576" y="142" width="24" height="32" rx="10" fill="#2A3142"/>
+      <rect x="556" y="268" width="64" height="106" rx="4" fill="#FAF8F4" fill-opacity="0.92"/>
+      <line x1="568" y1="300" x2="608" y2="300" stroke="#99743A" stroke-width="2"/>
+      <line x1="568" y1="316" x2="598" y2="316" stroke="#1E3888" stroke-width="2"/>
+    </g>
+    <!-- Stone bowl of textured Nila & Argan exfoliating scrub -->
+    <g filter="url(#softShadow)">
+      <path d="M180 345 Q195 468 370 468 Q545 468 560 345 Z" fill="url(#ceramic)" stroke="#D4CBB8" stroke-width="2"/>
+      <ellipse cx="370" cy="345" rx="190" ry="30" fill="#1E3888"/>
+      <path d="M210 342 Q290 228 370 212 Q450 228 530 342 Q455 368 370 368 Q285 368 210 342 Z" fill="url(#indigoSoft)"/>
+      <!-- Fine exfoliating sugar/salt crystals & argan shimmer -->
+      <circle cx="310" cy="295" r="3.5" fill="#FAF8F4" fill-opacity="0.8"/>
+      <circle cx="345" cy="260" r="3" fill="#DFC48C" fill-opacity="0.85"/>
+      <circle cx="390" cy="245" r="3.5" fill="#FAF8F4" fill-opacity="0.8"/>
+      <circle cx="425" cy="278" r="3" fill="#DFC48C" fill-opacity="0.85"/>
+      <circle cx="365" cy="308" r="4" fill="#FAF8F4" fill-opacity="0.75"/>
+      <circle cx="458" cy="316" r="3" fill="#FAF8F4" fill-opacity="0.75"/>
+      <circle cx="282" cy="322" r="3" fill="#DFC48C" fill-opacity="0.8"/>
+    </g>
+  </svg>
