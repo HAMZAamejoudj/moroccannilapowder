@@ -54,15 +54,35 @@ export function ContactForm() {
     setSubmitting(true);
     setErrors({});
     try {
-      const res = await fetch('/api/contact', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...form, locale, website: new FormData(e.currentTarget as HTMLFormElement).get('website') || '' }),
+      const honeypot = new FormData(e.currentTarget as HTMLFormElement).get('website');
+      if (honeypot) {
+        setErrors({ server: t('errors.server') });
+        return;
+      }
+      const refId = `MNP-${crypto.randomUUID().slice(0, 12).toUpperCase()}`;
+      const payload = new FormData();
+      payload.set('access_key', process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || 'fcd22b6a-e86f-42d0-b7f4-8dad051746b6');
+      payload.set('subject', `[${refId}] B2B inquiry`);
+      payload.set('from_name', 'MoroccanNilaPowder.com B2B Desk');
+      payload.set('name', form.name.trim());
+      payload.set('company', form.company.trim());
+      payload.set('email', form.email.trim());
+      payload.set('country', form.country.trim());
+      payload.set('inquiryType', form.inquiryType);
+      payload.set('product', form.product);
+      payload.set('volume', form.volume.trim());
+      payload.set('message', form.message.trim());
+      payload.set('locale', locale);
+
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: payload,
       });
-      const data = (await res.json()) as { ok?: boolean; referenceId?: string };
-      if (!res.ok || !data.ok || !data.referenceId) {
+      const data = (await res.json()) as { success?: boolean };
+      if (!res.ok || data.success !== true) {
         setErrors({ server: t('errors.server') });
       } else {
-        setReferenceId(data.referenceId);
+        setReferenceId(refId);
       }
     } catch {
       setErrors({ server: t('errors.server') });
